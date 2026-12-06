@@ -1,3 +1,3 @@
-i love ai v6
+i love ai v7
 
 
